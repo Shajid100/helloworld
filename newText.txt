@@ -1,0 +1,2 @@
+Hello Bangladesh How are you
+cmdkey /delete:git:https://github.com
